@@ -106,3 +106,34 @@ der Studiengang|the degree course, the study programme||
 vertraut sein mit|to be familiar with (mit + dative)||
 hetzen|to rush, to hurry (zu / nach / durch)||
 sich erinnern an|to remember (an + acc.)||
+@2026-11-26
+die Hierarchie|the hierarchy||
+flach|flat (a flat hierarchy: few levels)||
+steil|steep (a very vertical hierarchy)||
+der Chef|the boss||
+der Vorgesetzte|the superior, the line manager (die Vorgesetzte: female)||
+der Mitarbeiter|the employee, the co-worker (die Mitarbeiterin)||
+der Kollege|the colleague (die Kollegin)||
+die Zusammenarbeit|cooperation, working together||
+hochnäsig|snooty, stuck-up, arrogant||
+der Assistent|the assistant (die Assistentin)||
+der Mentor|the mentor (die Mentorin)||
+die Verantwortung|the responsibility||
+Verantwortung übernehmen|to take on responsibility||
+Verantwortung abgeben|to hand over responsibility, to delegate||
+Verantwortung tragen|to bear responsibility, to be responsible||
+die Aufgabe|the task||
+der Vorstand|the executive board||
+der Direktor|the director (die Direktorin)||
+die Teamleitung|team leadership, the team lead||
+der Lehrling|the apprentice||
+die Unterstützung|the support, the help||
+organisieren|to organise||
+kritisieren|to criticise||
+kündigen|to resign, to quit; to dismiss (jemandem kündigen)||
+feuern|to fire (informal)||
+entlassen|to dismiss, to lay off||
+das Ziel|the goal, the target||
+ein Ziel verfehlen|to miss a goal||
+ein Ziel festlegen|to set a goal||
+ein Ziel erreichen|to reach a goal||

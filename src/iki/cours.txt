@@ -106,3 +106,34 @@ der Studiengang|la filière d'études, le cursus|Studiengänge|
 vertraut sein mit|bien connaître, être familier de (mit + datif)||
 hetzen|se dépêcher, courir (zu / nach / durch)||hetzt · hetzte · ist gehetzt
 sich erinnern an|se souvenir de (an + acc.)||
+@2026-11-26
+die Hierarchie|la hiérarchie|Hierarchien|
+flach|plat (une hiérarchie plate : peu de niveaux)||
+steil|raide, pentu (une hiérarchie très verticale)||
+der Chef|le chef, le patron|Chefs|
+der Vorgesetzte|le supérieur hiérarchique (die Vorgesetzte : la supérieure)|Vorgesetzten|
+der Mitarbeiter|le collaborateur, l'employé (die Mitarbeiterin)|Mitarbeiter|
+der Kollege|le collègue (die Kollegin)|Kollegen|
+die Zusammenarbeit|la collaboration, le travail ensemble||
+hochnäsig|hautain, prétentieux, pédant||
+der Assistent|l'assistant (die Assistentin)|Assistenten|
+der Mentor|le mentor (die Mentorin)|Mentoren|
+die Verantwortung|la responsabilité||
+Verantwortung übernehmen|prendre la responsabilité, assumer||
+Verantwortung abgeben|déléguer, se décharger d'une responsabilité||
+Verantwortung tragen|porter, avoir la responsabilité||
+die Aufgabe|la tâche, la mission|Aufgaben|
+der Vorstand|le directoire, la direction (d'une grande entreprise)|Vorstände|
+der Direktor|le directeur (die Direktorin)|Direktoren|
+die Teamleitung|la direction d'équipe, le chef d'équipe|Teamleitungen|
+der Lehrling|l'apprenti|Lehrlinge|
+die Unterstützung|le soutien, l'aide||
+organisieren|organiser||organisiert · organisierte · hat organisiert
+kritisieren|critiquer||kritisiert · kritisierte · hat kritisiert
+kündigen|démissionner ; licencier (jemandem kündigen)||kündigt · kündigte · hat gekündigt
+feuern|virer (familier)||feuert · feuerte · hat gefeuert
+entlassen|licencier, renvoyer||entlässt · entließ · hat entlassen
+das Ziel|le but, l'objectif|Ziele|
+ein Ziel verfehlen|manquer, rater un objectif||
+ein Ziel festlegen|fixer un objectif||
+ein Ziel erreichen|atteindre un objectif||

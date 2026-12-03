@@ -106,3 +106,34 @@ der Studiengang|la carrera, el programa de estudios||
 vertraut sein mit|estar familiarizado con (mit + dativo)||
 hetzen|ir con prisas, correr (zu / nach / durch)||
 sich erinnern an|acordarse de (an + acus.)||
+@2026-11-26
+die Hierarchie|la jerarquía||
+flach|plano (una jerarquía plana: pocos niveles)||
+steil|empinado (una jerarquía muy vertical)||
+der Chef|el jefe||
+der Vorgesetzte|el superior (die Vorgesetzte: la superiora)||
+der Mitarbeiter|el empleado, el colaborador (die Mitarbeiterin)||
+der Kollege|el colega (die Kollegin)||
+die Zusammenarbeit|la colaboración, el trabajo conjunto||
+hochnäsig|altivo, creído, arrogante||
+der Assistent|el asistente (die Assistentin)||
+der Mentor|el mentor (die Mentorin)||
+die Verantwortung|la responsabilidad||
+Verantwortung übernehmen|asumir la responsabilidad||
+Verantwortung abgeben|delegar la responsabilidad||
+Verantwortung tragen|tener la responsabilidad, ser responsable||
+die Aufgabe|la tarea||
+der Vorstand|la junta directiva||
+der Direktor|el director (die Direktorin)||
+die Teamleitung|la dirección del equipo, el jefe de equipo||
+der Lehrling|el aprendiz||
+die Unterstützung|el apoyo, la ayuda||
+organisieren|organizar||
+kritisieren|criticar||
+kündigen|dimitir, renunciar; despedir (jemandem kündigen)||
+feuern|echar (coloquial)||
+entlassen|despedir||
+das Ziel|el objetivo, la meta||
+ein Ziel verfehlen|no alcanzar un objetivo||
+ein Ziel festlegen|fijar un objetivo||
+ein Ziel erreichen|alcanzar un objetivo||
