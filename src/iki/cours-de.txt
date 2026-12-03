@@ -106,3 +106,34 @@ der Studiengang|das Fach, das man an der Universität studiert
 vertraut sein mit|etwas gut kennen
 hetzen|sich sehr beeilen, schnell laufen
 sich erinnern an|an etwas aus der Vergangenheit denken
+@2026-11-26
+die Hierarchie|die Rangordnung in einer Firma: wer wem Anweisungen geben darf
+flach|mit wenigen Ebenen zwischen Chef und Mitarbeitern
+steil|mit vielen Ebenen von oben nach unten
+der Chef|die Person, die eine Firma oder ein Team leitet
+der Vorgesetzte|die Person, die im Beruf über einem steht und Anweisungen gibt
+der Mitarbeiter|eine Person, die in einer Firma arbeitet
+der Kollege|eine Person, mit der man zusammen arbeitet
+die Zusammenarbeit|gemeinsam an etwas arbeiten
+hochnäsig|arrogant; man hält sich für etwas Besseres
+der Assistent|eine Person, die dem Chef bei der Arbeit hilft
+der Mentor|eine erfahrene Person, die einen Jüngeren berät und begleitet
+die Verantwortung|die Pflicht, für etwas zu sorgen und dafür geradezustehen
+Verantwortung übernehmen|bereit sein, für etwas einzustehen
+Verantwortung abgeben|eine Pflicht an eine andere Person weitergeben
+Verantwortung tragen|für etwas zuständig sein
+die Aufgabe|etwas, das man erledigen muss
+der Vorstand|die oberste Leitung einer großen Firma oder eines Vereins
+der Direktor|der Leiter einer Firma, einer Schule oder einer Abteilung
+die Teamleitung|die Führung einer Arbeitsgruppe
+der Lehrling|eine junge Person, die einen Beruf lernt (ein Azubi)
+die Unterstützung|die Hilfe
+organisieren|planen und vorbereiten
+kritisieren|sagen, was schlecht oder falsch ist
+kündigen|einen Arbeitsvertrag beenden
+feuern|umgangssprachlich: jemanden aus der Firma werfen
+entlassen|einem Mitarbeiter die Stelle wegnehmen
+das Ziel|das, was man erreichen will
+ein Ziel verfehlen|nicht schaffen, was man wollte
+ein Ziel festlegen|bestimmen, was man erreichen will
+ein Ziel erreichen|schaffen, was man wollte
