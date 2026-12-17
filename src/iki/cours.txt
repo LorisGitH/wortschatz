@@ -154,3 +154,33 @@ die Selbstverwirklichung|l'épanouissement personnel, la réalisation de soi||
 zwanglos|décontracté, informel, sans contrainte||
 der Flur|le couloir|Flure|
 gegenseitige Wertschätzung|l'estime mutuelle, le respect mutuel||
+@2026-12-15
+jemandem etwas widmen|dédier, consacrer quelque chose à quelqu'un (datif + acc.)||widmet · widmete · hat gewidmet
+sich etwas widmen|se consacrer à quelque chose, à quelqu'un (+ datif)||widmet sich · widmete sich · hat sich gewidmet
+neugierig sein|être curieux||
+jemanden trösten|réconforter, consoler quelqu'un (+ acc.)||
+durch und durch|complètement, jusqu'au bout des ongles||
+der sorgenfreie Umgang mit|le rapport décomplexé, sans souci à (mit + datif)||
+die Nahrungsaufnahme|l'alimentation, la prise de nourriture||
+aufmerksam|attentif, attentionné||
+wortreich|verbeux, avec force mots||
+jemanden begleiten|accompagner quelqu'un (+ acc.)||
+landen|atterrir, finir quelque part (+ préposition de lieu)||landet · landete · ist gelandet
+etwas senken|baisser, réduire quelque chose (+ acc.)||
+wertvoll|précieux, de valeur||
+Leistung bringen|être performant, fournir un bon travail||
+verständnislos|sans comprendre, incrédule||
+etwas tanken|faire le plein de quelque chose, prendre de l'essence (+ acc.)||
+sich aufregen über|s'énerver, s'agacer de (über + acc.)||regt sich auf · regte sich auf · hat sich aufgeregt
+sachlich|objectif, factuel||
+etwas wiegen|peser quelque chose (+ acc.)||wiegt · wog · hat gewogen
+Auskunft geben|donner un renseignement||
+etwas zu sich nehmen|manger, absorber, prendre quelque chose (+ acc.)||
+schlicht und einfach|tout simplement, purement et simplement||
+ein Ei legen|pondre un œuf||
+jemanden retten|sauver quelqu'un, quelque chose (+ acc.)||
+das Kaufverhalten|le comportement d'achat||
+jemanden beeinflussen|influencer quelqu'un, quelque chose (mit / durch : par)||
+etwas im Griff haben|maîtriser quelque chose, avoir la situation en main||
+fix und fertig sein|être crevé, à bout||
+grinsen|sourire (d'un air narquois), ricaner||grinst · grinste · hat gegrinst

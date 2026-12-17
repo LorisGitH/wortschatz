@@ -154,3 +154,33 @@ die Selbstverwirklichung|self-fulfilment, self-realisation||
 zwanglos|relaxed, informal, casual||
 der Flur|the corridor, the hallway||
 gegenseitige Wertschätzung|mutual appreciation, mutual respect||
+@2026-12-15
+jemandem etwas widmen|to dedicate something to someone (dative + acc.)||
+sich etwas widmen|to devote oneself to something, someone (+ dative)||
+neugierig sein|to be curious||
+jemanden trösten|to comfort, to console someone (+ acc.)||
+durch und durch|through and through, completely||
+der sorgenfreie Umgang mit|the carefree approach to (mit + dative)||
+die Nahrungsaufnahme|food intake, eating||
+aufmerksam|attentive, observant||
+wortreich|wordy, verbose||
+jemanden begleiten|to accompany someone (+ acc.)||
+landen|to land, to end up somewhere (+ preposition of place)||
+etwas senken|to lower, to reduce something (+ acc.)||
+wertvoll|valuable, precious||
+Leistung bringen|to perform, to deliver results||
+verständnislos|uncomprehending, baffled||
+etwas tanken|to fill up with something, to refuel (+ acc.)||
+sich aufregen über|to get worked up, annoyed about (über + acc.)||
+sachlich|objective, factual||
+etwas wiegen|to weigh something (+ acc.)||
+Auskunft geben|to give information||
+etwas zu sich nehmen|to eat, to take something (food, drink) (+ acc.)||
+schlicht und einfach|simply, plain and simple||
+ein Ei legen|to lay an egg||
+jemanden retten|to save, to rescue someone, something (+ acc.)||
+das Kaufverhalten|purchasing behaviour, buying habits||
+jemanden beeinflussen|to influence someone, something (mit / durch: by)||
+etwas im Griff haben|to have something under control||
+fix und fertig sein|to be worn out, exhausted||
+grinsen|to grin, to smirk||

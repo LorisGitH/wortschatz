@@ -154,3 +154,33 @@ die Selbstverwirklichung|la autorrealización||
 zwanglos|relajado, informal, sin formalidades||
 der Flur|el pasillo||
 gegenseitige Wertschätzung|el aprecio mutuo, el respeto mutuo||
+@2026-12-15
+jemandem etwas widmen|dedicar algo a alguien (dativo + acus.)||
+sich etwas widmen|dedicarse a algo, a alguien (+ dativo)||
+neugierig sein|ser curioso||
+jemanden trösten|consolar a alguien (+ acus.)||
+durch und durch|de pies a cabeza, completamente||
+der sorgenfreie Umgang mit|la relación despreocupada con (mit + dativo)||
+die Nahrungsaufnahme|la ingesta de alimentos||
+aufmerksam|atento||
+wortreich|verboso, con muchas palabras||
+jemanden begleiten|acompañar a alguien (+ acus.)||
+landen|aterrizar, acabar en algún sitio (+ preposición de lugar)||
+etwas senken|bajar, reducir algo (+ acus.)||
+wertvoll|valioso||
+Leistung bringen|rendir, dar resultados||
+verständnislos|sin comprender, perplejo||
+etwas tanken|repostar, llenar el depósito de algo (+ acus.)||
+sich aufregen über|enfadarse, alterarse por (über + acus.)||
+sachlich|objetivo, neutral||
+etwas wiegen|pesar algo (+ acus.)||
+Auskunft geben|dar información||
+etwas zu sich nehmen|comer, tomar algo (+ acus.)||
+schlicht und einfach|simple y llanamente||
+ein Ei legen|poner un huevo||
+jemanden retten|salvar, rescatar a alguien, algo (+ acus.)||
+das Kaufverhalten|el comportamiento de compra||
+jemanden beeinflussen|influir en alguien, algo (mit / durch: con, mediante)||
+etwas im Griff haben|tener algo bajo control||
+fix und fertig sein|estar hecho polvo, agotado||
+grinsen|sonreír con picardía, sonreír burlonamente||
